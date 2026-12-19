@@ -1,6 +1,0 @@
-# 规则名称: YGP（个人仓库）
-
-# 规则统计: 2
-
-host-suffix, youtube.com, proxy
-host-suffix, googlevideo.com, proxy
