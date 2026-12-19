@@ -1,0 +1,9 @@
+# 规则名称: YGP（个人仓库）
+
+# 规则统计: 2
+
+no_resolve: true
+
+domain_suffix_set:
+  - youtube.com
+  - googlevideo.com
