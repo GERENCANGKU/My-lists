@@ -1,0 +1,10 @@
+# 规则名称: Apple-GPTAi（个人仓库）
+# 规则统计: 4
+# apple地区检测
+DOMAIN,gspe1-ssl.ls.apple.com,PROXY
+# Apple隐私中继
+DOMAIN,apple-relay.apple.com,PROXY
+# Apple登录
+DOMAIN,setup.icloud.com,PROXY
+# Apple账户
+DOMAIN,gsa.apple.com,PROXY

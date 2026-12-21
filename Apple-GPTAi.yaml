@@ -1,0 +1,12 @@
+# 规则名称: Apple-GPTAi（个人仓库）
+# 规则统计: 4
+no_resolve: true
+domain_set:
+  # apple地区检测
+  - gspe1-ssl.ls.apple.com
+  # Apple隐私中继
+  - apple-relay.apple.com
+  # Apple登录
+  - setup.icloud.com
+  # Apple账户
+  - gsa.apple.com
