@@ -1,0 +1,14 @@
+#!name = Telegram 跳转（个人仓库）
+#!desc = 将 t.me / telegram.me 链接重定向到所选 Telegram 客户端，在插件参数里选择客户端。选 Telegram 时不跳转。
+#!author = gerencangku
+#!icon = https://iili.io/KQX347S.png
+#!tag = 工具
+
+[Argument]
+CLIENT = select, "Telegram", "Nagram", "Swiftgram", "Turrit", "iMe", "Nicegram", "Lingogram", "Regram", tag=Telegram 客户端, desc=选择要跳转到的 Telegram 客户端
+
+[Script]
+http-request ^https?://(t\.me|telegram\.me)/.+ script-path=https://raw.githubusercontent.com/gerencangku/My-lists/main/TgRedirect.js, timeout=10, argument=[{CLIENT}], tag=Telegram 链接重定向
+
+[MitM]
+hostname = t.me, telegram.me
