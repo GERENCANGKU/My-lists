@@ -1,0 +1,10 @@
+#!name=Eplayer预告片换IMDb
+#!desc=Eplayer 预告片改走 IMDb 源，查不到保持 YouTube
+#!author=gerencangku
+
+[Script]
+http-response ^https:\/\/tmdb\.eplayerx\.com\/tmdb\/(movie|tv)\/trailers script-path=https://raw.githubusercontent.com/gerencangku/My-lists/main/EplayerImdbTrailer.js, requires-body=true, timeout=30, tag=Eplayer预告片换IMDb
+http-response ^https:\/\/www\.youtube\.com\/youtubei\/v1\/player script-path=https://raw.githubusercontent.com/gerencangku/My-lists/main/EplayerImdbTrailer.js, requires-body=true, tag=Eplayer预告片换IMDb播放
+
+[MitM]
+hostname = tmdb.eplayerx.com, www.youtube.com
