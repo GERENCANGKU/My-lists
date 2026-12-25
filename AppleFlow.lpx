@@ -4,7 +4,7 @@
 #!homepage=https://github.com/Kianuni/AppleFlow
 
 [Argument]
-Policy=select,PROXY,tag=Policy,desc=填写配置中的低延迟美国策略组或节点名称，确保支持 UDP / QUIC 且勿对 apple-relay 启用 REJECT
+Policy=input,Ai,tag=Policy,desc=填写配置中的低延迟美国策略组或节点名称，确保支持 UDP / QUIC 且勿对 apple-relay 启用 REJECT
 
 [Rule]
 DOMAIN-SUFFIX,guzzoni.apple.com,DIRECT
