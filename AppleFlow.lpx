@@ -6,6 +6,9 @@
 [Argument]
 Policy=input,Ai,tag=Policy,desc=填写配置中的低延迟美国策略组或节点名称，确保支持 UDP / QUIC 且勿对 apple-relay 启用 REJECT
 
+[General]
+real-ip = guzzoni.apple.com, *.guzzoni.apple.com, *.siri.apple.com, dejavu.apple.com, sequoia.apple.com, *.smoot.apple.com, *.push.apple.com
+
 [Rule]
 DOMAIN-SUFFIX,guzzoni.apple.com,DIRECT
 DOMAIN-SUFFIX,siri.apple.com,DIRECT
